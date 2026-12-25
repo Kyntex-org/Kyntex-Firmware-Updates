@@ -3,11 +3,11 @@
   "hardware": "xiao-nrf54l15-sense",
   "minimumOTAFirmware": "1.6.0-nrf54",
   "latest": {
-    "version": "1.6.3-nrf54",
-    "title": "Kyntex Band 1.6.3",
-    "notes": "Requires Kyntex iOS 2.4.3 or later. Workout start and calibration now use the same 1,500-count FSR fit threshold. Workouts start after 1.5 seconds at or above the threshold and end after 3 seconds below it. Fixes repeated workout starts when the band is tight at power-on and improves sensor wake and workout recovery. End your workout and charge the band to at least 40% before installing.",
-    "packageURL": "https://raw.githubusercontent.com/Kyntex-org/Kyntex-Firmware-Updates/main/firmware-updates/kyntex-firmware-1.6.3-nrf54.signed.bin",
-    "sha256": "906fcc4e3f7209db9bc43ba7a708620c2592e2e4c602a189757d5d138258ba75",
+    "version": "1.6.4-nrf54",
+    "title": "Kyntex Band 1.6.4",
+    "notes": "Improves workout recovery and calibration. Requires Kyntex iOS 2.4.3 or later. End your workout, charge to 40% and leave the band still near your phone.",
+    "packageURL": "https://raw.githubusercontent.com/Kyntex-org/Kyntex-Firmware-Updates/main/firmware-updates/kyntex-firmware-1.6.4-nrf54.signed.bin",
+    "sha256": "a3dd01bb2b20e318d685a3b0be1d924fb9ac70b632fe165eda35909f3f40ca3e",
     "minimumBatteryPercent": 40,
     "mandatory": false,
     "minimumAppVersion": "2.4.3"
