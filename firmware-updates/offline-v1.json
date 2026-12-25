@@ -3,11 +3,11 @@
   "hardware": "xiao-nrf54l15-sense",
   "minimumOTAFirmware": "1.6.0-nrf54",
   "latest": {
-    "version": "1.6.5-nrf54",
-    "title": "Kyntex Band V1.6.5",
+    "version": "1.6.9-nrf54",
+    "title": "Kyntex Band V1.6.9",
     "notes": "Adds secure offline workout syncing for one paired iPhone. Requires Kyntex iOS 2.4.4 or later. End the workout, charge to 40% and keep the band loose and still near the phone. After the update, follow the pairing instructions in the app to enable saved workout downloads.",
-    "packageURL": "https://raw.githubusercontent.com/Kyntex-org/Kyntex-Firmware-Updates/main/firmware-updates/kyntex-firmware-1.6.5-nrf54.signed.bin",
-    "sha256": "4367f7fa243bbe54b192e062cbfaadcf6f5bf012f58d56898715c427186ed414",
+    "packageURL": "https://raw.githubusercontent.com/Kyntex-org/Kyntex-Firmware-Updates/main/firmware-updates/kyntex-firmware-1.6.9-nrf54.signed.bin",
+    "sha256": "89d24b70068cb45ab2063b2b459a67913cda0368372b2036a8a45db1876d035c",
     "minimumBatteryPercent": 40,
     "minimumAppVersion": "2.4.4",
     "mandatory": false
