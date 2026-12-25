@@ -3,11 +3,11 @@
   "hardware": "xiao-nrf54l15-sense",
   "minimumOTAFirmware": "1.6.0-nrf54",
   "latest": {
-    "version": "1.6.10-nrf54",
-    "title": "Kyntex Band V1.6.10",
-    "notes": "Improves firmware startup and confirmation after a Bluetooth update. Use Kyntex iOS 2.4.5 or later for improved restart detection. End any workout, charge to 40% and leave the band loose and still near your iPhone until the update finishes.",
-    "packageURL": "https://raw.githubusercontent.com/Kyntex-org/Kyntex-Firmware-Updates/main/firmware-updates/kyntex-firmware-1.6.10-nrf54.signed.bin",
-    "sha256": "b099f53be8fa3ccc29a2feb4dab882cf08505a2daf842898fd4be9f8fe585ad1",
+    "version": "1.6.11-nrf54",
+    "title": "Kyntex Band V1.6.11",
+    "notes": "Blocks automatic and manual workouts during band updates and checks battery at the start of each update. Use Kyntex iOS 2.4.6 for improved Bluetooth recovery. For this install, end your workout, charge to 40% and keep the band loose and still near your iPhone.",
+    "packageURL": "https://raw.githubusercontent.com/Kyntex-org/Kyntex-Firmware-Updates/main/firmware-updates/kyntex-firmware-1.6.11-nrf54.signed.bin",
+    "sha256": "dec3ec6fd7227a287bccbb5e0fa65a4637896405eaf9b7f3a4fb8e8697b691fe",
     "minimumBatteryPercent": 40,
     "minimumAppVersion": "2.4.4",
     "mandatory": false
